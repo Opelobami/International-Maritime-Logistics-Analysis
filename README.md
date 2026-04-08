@@ -1,7 +1,7 @@
 # Project Overview
 This project analyzes international maritime logistics operations data for Global Maritime Solutions, covering terminal movements, vessel types, cargo volumes, shift patterns, and regional hub performance from 2021 through 2024.
 The business context is specific and high-stakes: following the 2021 Suez Canal disruption, the company identified persistent operational inconsistencies across its terminal network. The executive team's Q1 2025 operational review requires data-driven answers on bottlenecks, underperformance, and a concrete path to a 15% reduction in cargo movement times.
-The final deliverable is a three-page interactive Power BI dashboard — built around three analytical lenses: executive overview, infrastructure bottlenecks, and efficiency anomalies
+The final deliverable is a three-page interactive Power BI dashboard built around three analytical lenses: executive overview, infrastructure bottlenecks, and efficiency anomalies
 
 ---
 
@@ -58,7 +58,7 @@ Because in maritime logistics, every hour of avoidable delay has a cost. And eve
 - Night shifts are faster than day shifts by 8.91 hours - counter to common operational assumption. Day shift averages 505.72 hrs vs night at 496.81 hrs across 7K and 8K movements respectively. This pattern warrants investigation into why day shift conditions are creating the drag.
 - Passenger vessels are the slowest category at 511.67 hours - nearly 16 hours slower than Container vessels (495.85 hrs). If Passenger vessel scheduling is concentrated at already-overloaded terminals, the compounding effect is significant.
 - Aging vessels average 509.29 hours but Old Fleet averages only 495.89 hours - a 13.4-hour gap in the opposite direction of what infrastructure logic would predict. "Aging" vessels may represent a specific vessel class or maintenance pattern worth isolating, not just an age cohort.
-- AMER is the slowest regional hub at 505.66 hours while APAC leads at 499.11 hours — a 6.55-hour regional gap. Within AMER, Container vessels average 507.33 hours — the worst vessel-region combination in the entire network. LATAM Cargo at 476.52 hours is the best-performing combination and a potential efficiency model.
+- AMER is the slowest regional hub at 505.66 hours while APAC leads at 499.11 hours, a 6.55-hour regional gap. Within AMER, Container vessels average 507.33 hours, the worst vessel-region combination in the entire network. LATAM Cargo at 476.52 hours is the best-performing combination and a potential efficiency model.
 
 ---
 
@@ -72,12 +72,12 @@ Because in maritime logistics, every hour of avoidable delay has a cost. And eve
 
 ---
 
-## ✅ Strategic Recommendations
+## Strategic Recommendations
 - Rebalance terminal load distribution immediately. Implement a load-balancing algorithm that redistributes movements from the 15 overloaded terminals to the 20 underutilized ones.
 - Reassign Passenger vessel scheduling away from overloaded terminals. At 511.67 hours they are the slowest category. routing them through underutilized terminals with available capacity would reduce both their own duration and the congestion load on overloaded facilities.
 - Expand night shift volume where operationally feasible. Night shift's 8.91-hour speed advantage is consistent and significant. Gradually shifting more movements to night operations, starting at terminals with the most severe overload, could reduce network-wide avg duration without adding any infrastructure.
 - Audit AMER Container operations for root cause. At 507.33 hours this vessel-region combination is the worst in the network. The audit should examine terminal assignment patterns, carrier scheduling, dwell time, and equipment availability before the next operational review.
-- Use LATAM Cargo as the efficiency benchmark — at 476.52 hours it is the best-performing combination in the entire network. Identifying what LATAM Cargo operations do differently — scheduling, terminal assignment, crew patterns, vessel condition — and replicating those practices in AMER and EMEA is the most evidence-based path to the 15% target.
+- Use LATAM Cargo as the efficiency benchmark — at 476.52 hours it is the best-performing combination in the entire network. Identifying what LATAM Cargo operations do differently; scheduling, terminal assignment, crew patterns, vessel condition, and replicating those practices in AMER and EMEA is the most evidence-based path to the 15% target.
 - Build a formal disruption early-warning framework. The Suez analysis proves the data can detect when a disruption occurred and measure its recovery arc. Formalizing this into a real-time monitoring layer would give operations leadership a 48–72 hour heads-up on emerging disruption patterns rather than a retrospective six-day surprise.
 
 ---
