@@ -84,13 +84,13 @@ Because in maritime logistics, every hour of avoidable delay has a cost. And eve
 
 ## Documentation  
 
-[**View pbix, pdf snapshot excel and docs file**](https://drive.google.com/drive/folders/1CWMbq_VHrZrbCbi84xGwfd3wk5qfgVOB?usp=drive_link)
+[**View pbix file, report visual, and dataset**](https://drive.google.com/drive/folders/1CWMbq_VHrZrbCbi84xGwfd3wk5qfgVOB?usp=drive_link)
 
 ---
 
 ## Dashboard Visualization
 
-[**View the dashboard screenshot here**](https://drive.google.com/file/d/1P77EDyaY63hKBllzSW2Fwl0b9eXtB_3y/view?usp=drive_link)
+[**View Report Visuals**](https://drive.google.com/file/d/1P77EDyaY63hKBllzSW2Fwl0b9eXtB_3y/view?usp=drive_link)
 
 ---
 ## 🤝 Connect & Feedback
